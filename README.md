@@ -15,4 +15,4 @@ The Virtual Classroom project is a web-based platform designed to facilitate onl
 
 ## Technologies Used
 
-- ASP.NET Core, Microsoft SQL Server (MSSQL) ,Razor Pages, JavaScript, ASP.NET Identity
+- ASP.NET Core, Microsoft SQL Server (MSSQL) ,Razor Pages, ASP.NET Identity
